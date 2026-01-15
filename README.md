@@ -1,21 +1,18 @@
-# Hi, I'm Appar 
+### Hello!
 
-**CS Student @ University of North Texas** | **Cybersecurity Enthusiast**
+<!--
+**Stormersyle/Stormersyle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-### 🛠️ Tech Stack
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+Here are some ideas to get you started:
 
-### 🎯 Focus Areas
-- Ethical Hacking & Penetration Testing
-- Secure Software Development
-- Vulnerability Assessment
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
 
-### 📫 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/apparthebe/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/limlee23)
-
----
-*Currently exploring the intersection of security and software development*
+I'm Appar, cs and cybersecurity student at UNT.
