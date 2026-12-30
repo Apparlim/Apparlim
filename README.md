@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Two tigers resting under a cherry tree by moonlight">
+<img src="./banner.svg?v=2" width="100%" alt="A tiger and two cubs walking past a cherry tree and full moon">
 
 **Cybersecurity major at UNT.** I've grown the most at hackathons, building fast and learning alongside good teammates. Between them, I do research.
 
