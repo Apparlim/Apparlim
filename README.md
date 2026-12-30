@@ -1,11 +1,12 @@
 <img src="./banner.svg?v=3" width="100%" alt="Appar: a panda snoring on a cherry tree branch under a full moon">
 
-**Cybersecurity major at UNT.** I've grown the most at hackathons, building fast and learning alongside good teammates. Between them, I do research.
+I finished my cybersecurity degree at UNT in May 2026. Now I do AI security research with a lab at the University of Arizona. I've grown the most at hackathons, building fast and learning alongside good teammates.
 
 **A few things I've built**
 
 - [**patchproof**](https://github.com/Apparlim/patchproof): checks whether a security patch closes the hole or only the reported example
 - [**jetlag**](https://github.com/Apparlim/jetlag): two logins, two cities. Could one person have made the trip?
 - [**FirmwareCI**](https://github.com/Apparlim/FirmwareCI): boots a tiny Raspberry Pi program in an emulator on every push
+- [**hackmit2025**](https://github.com/Apparlim/hackmit2025): a health helper you talk to, HackMIT semi-finalist
 
 `Python` `C` `JavaScript`
