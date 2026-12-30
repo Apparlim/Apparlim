@@ -7,6 +7,6 @@ I finished my cybersecurity degree at UNT in May 2026. I've done research in AI 
 - [**patchproof**](https://github.com/Apparlim/patchproof): checks whether a security patch closes the hole or only the reported example.
 - [**jetlag**](https://github.com/Apparlim/jetlag): two logins, two cities. Could one person have made the trip? [Ask the panda](https://apparlim.github.io/jetlag/)
 - [**FirmwareCI**](https://github.com/Apparlim/FirmwareCI): boots a tiny Raspberry Pi program in an emulator on every push
-- [**hackmit2025**](https://github.com/Apparlim/hackmit2025): a health helper you talk to, HackMIT semi-finalist. [See it](https://apparlim.github.io/hackmit2025/)
+- [**hackmit2025**](https://github.com/Apparlim/hackmit2025): a health helper you talk to, built at HackMIT 2025. [See it](https://apparlim.github.io/hackmit2025/)
 
 `Python` `C` `JavaScript`
