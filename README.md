@@ -1,4 +1,4 @@
-<img src="./banner.svg?v=2" width="100%" alt="A tiger and two cubs walking past a cherry tree and full moon">
+<img src="./banner.svg?v=3" width="100%" alt="Appar: a panda snoring on a cherry tree branch under a full moon">
 
 **Cybersecurity major at UNT.** I've grown the most at hackathons, building fast and learning alongside good teammates. Between them, I do research.
 
