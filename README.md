@@ -1,6 +1,6 @@
 <img src="./banner.svg?v=3" width="100%" alt="Appar: a panda snoring on a cherry tree branch under a full moon">
 
-I finished my cybersecurity degree at UNT in May 2026. Now I do AI security research with a lab at the University of Arizona. I've grown the most at hackathons, building fast and learning alongside good teammates.
+I finished my cybersecurity degree at UNT in May 2026. I've done research in AI security too. I've grown the most at hackathons, building fast and learning alongside good teammates.
 
 **A few things I've built**
 
