@@ -6,6 +6,6 @@
 
 - [**patchproof**](https://github.com/Apparlim/patchproof): checks whether a security patch closes the hole or only the reported example
 - [**jetlag**](https://github.com/Apparlim/jetlag): two logins, two cities. Could one person have made the trip?
-- [**FirmwareCI**](https://github.com/Apparlim/FirmwareCI): tests bare-metal Raspberry Pi 4 firmware automatically
+- [**FirmwareCI**](https://github.com/Apparlim/FirmwareCI): boots a tiny Raspberry Pi program in an emulator on every push
 
 `Python` `C` `JavaScript`
